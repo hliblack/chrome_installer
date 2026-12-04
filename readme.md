@@ -69,17 +69,17 @@ b6a13cc3317b131bfe1c47354b81adf4e983ed5f804063a25d47697a47b8b4d8  x86_160.0.8171
 
 | Architecture | Version | Size | SHA-256 | Download |
 |--------------|---------|------|---------|----------|
-| **x86** | `161.0.8199.0` | 610.21 MB | `ef3defbbe879cd4f...` | [Download](https://dl.google.com/release2/chrome/adstw63sht6kxxc4ti2gudmugcra_161.0.8199.0/161.0.8199.0_chrome_installer_uncompressed.exe) |
-| **x64** | `161.0.8199.0` | 744.48 MB | `aa1306f074831ce9...` | [Download](https://dl.google.com/release2/chrome/acoaxvdgne7f5bqyxnkxxazfyckq_161.0.8199.0/161.0.8199.0_chrome_installer_uncompressed.exe) |
-| **ARM64** | `161.0.8199.0` | 694.84 MB | `e633d94458d88411...` | [Download](https://dl.google.com/release2/chrome/lfz6dxbrdtrap6qirezpgtn5hi_161.0.8199.0/161.0.8199.0_chrome_installer_uncompressed.exe) |
+| **x86** | `161.0.8200.0` | 615.26 MB | `6229736f9f2c2b0d...` | [Download](https://dl.google.com/release2/chrome/ieztnlhmkj2r6e4l5iwhkzuaqi_161.0.8200.0/161.0.8200.0_chrome_installer_uncompressed.exe) |
+| **x64** | `161.0.8200.1` | 1.1 GB | `7ba25dcb03ad6f7d...` | [Download](https://dl.google.com/release2/chrome/milf5nrbotpaljoe7hwmyckugy_161.0.8200.1/161.0.8200.1_chrome_installer_uncompressed.exe) |
+| **ARM64** | `161.0.8200.0` | 694.46 MB | `84fded9ddd81b0b1...` | [Download](https://dl.google.com/release2/chrome/addt3xupnpypwfxiiwzeftk2b5eq_161.0.8200.0/161.0.8200.0_chrome_installer_uncompressed.exe) |
 
 <details>
 <summary>Full SHA-256 (sha256sum -c)</summary>
 
 ```
-ef3defbbe879cd4f2e06df99ccdd20a94838c3d1e96adbff88a3505f4ae27402  x86_161.0.8199.0_chrome_installer_uncompressed.exe
-aa1306f074831ce994bfecbee4d0c2e8df2ae799693289cadc2dd97762214931  x64_161.0.8199.0_chrome_installer_uncompressed.exe
-e633d94458d884115c236fd4f84382f27291135e1157040b910597261075db65  arm64_161.0.8199.0_chrome_installer_uncompressed.exe
+6229736f9f2c2b0d2f4fdb1ce11df2b9c40fc861c2f44ae9feeea30b535b0d43  x86_161.0.8200.0_chrome_installer_uncompressed.exe
+7ba25dcb03ad6f7dc1ca99dace84a5b1ae36ed76b87fcf42ef6bf63e8ea9232c  x64_161.0.8200.1_chrome_installer_uncompressed.exe
+84fded9ddd81b0b1faf5d75f794e6be7e971f04558970b64fa65642a38642d1e  arm64_161.0.8200.0_chrome_installer_uncompressed.exe
 ```
 
 </details>
